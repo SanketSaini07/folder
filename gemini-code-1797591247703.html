@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>॥ ॐ शान्तिः ॥ शोक संदेश एवं ब्रह्मभोज — श्री मंगल सिंह सैनी</title>
+
+    <!-- WhatsApp / Social Media Link Preview Metadata -->
+    <meta property="og:title" content="॥ ॐ शान्तिः ॥ शोक संदेश एवं ब्रह्मभोज — श्री मंगल सिंह सैनी">
+    <meta property="og:description" content="स्वर्गवास: 14 दिसंबर 2026 | ब्रह्मभोज: गुरुवार, 24 दिसंबर 2026 | स्थान: बहादरपुर जट्ट, हरिद्वार (उत्तराखण्ड)">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-outer: #e9dfd1;
+            --card-top: #fffdf8;
+            --card-bottom: #f9f2e6;
+            --box-bg: #fcf7ee;
+            --maroon: #64231c;
+            --maroon-soft: #7d3229;
+            --maroon-dark: #451611;
+            --gold: #a57d47;
+            --gold-light: #d6bc92;
+            --ink: #2c1c17;
+            --muted: #5d473e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-outer);
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(255, 250, 240, 0.75) 0%, transparent 65%),
+                radial-gradient(#d4c3ad 0.9px, transparent 0.9px);
+            background-size: 100% 100%, 24px 24px;
+            color: var(--ink);
+            font-family: 'Noto Serif Devanagari', serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 14px;
+            line-height: 1.65;
+        }
+
+        .card-shell {
+            width: 100%;
+            max-width: 580px;
+            padding: 10px;
+            background: linear-gradient(160deg, var(--card-top) 0%, var(--card-bottom) 100%);
+            border: 1px solid var(--gold-light);
+            border-radius: 8px;
+            box-shadow:
+                0 18px 45px rgba(69, 22, 17, 0.16),
+                0 2px 6px rgba(69, 22, 17, 0.08);
+        }
+
+        .card {
+            position: relative;
+            border: 3px double var(--maroon);
+            border-radius: 5px;
+            padding: 36px 26px 32px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Fine inner gold frame */
+        .card::before {
+            content: "";
+            position: absolute;
+            inset: 7px;
+            border: 1px solid var(--gold-light);
+            border-radius: 3px;
+            pointer-events: none;
+        }
+
+        /* Subtle corner ornaments */
+        .corner {
+            position: absolute;
+            width: 34px;
+            height: 34px;
+            color: var(--gold);
+            opacity: 0.78;
+            pointer-events: none;
+        }
+        .corner.tl { top: 10px; left: 10px; }
+        .corner.tr { top: 10px; right: 10px; transform: scaleX(-1); }
+        .corner.bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+        .corner.br { bottom: 10px; right: 10px; transform: scale(-1, -1); }
+
+        /* Top Header: Om Shanti + glowing diyas */
+        .header-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .invocation {
+            font-size: clamp(1.35rem, 5vw, 1.7rem);
+            font-weight: 700;
+            color: var(--maroon);
+            letter-spacing: 0.8px;
+            text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+        }
+
+        .diya-wrap {
+            position: relative;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .diya-wrap::before {
+            content: "";
+            position: absolute;
+            top: 4px;
+            width: 24px;
+            height: 24px;
+            background: radial-gradient(circle, rgba(242, 166, 65, 0.42) 0%, transparent 72%);
+            border-radius: 50%;
+            animation: glow 2.6s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            0% { transform: scale(0.92); opacity: 0.65; }
+            100% { transform: scale(1.18); opacity: 1; }
+        }
+
+        .diya {
+            width: 36px;
+            height: 36px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .flame {
+            transform-origin: 50% 80%;
+            animation: flicker 2.4s ease-in-out infinite alternate;
+        }
+
+        @keyframes flicker {
+            0% { transform: scale(1) rotate(-1.2deg); opacity: 0.92; }
+            50% { transform: scale(1.06, 1.1) rotate(1.2deg); opacity: 1; }
+            100% { transform: scale(0.97, 1.04) rotate(-0.6deg); opacity: 0.9; }
+        }
+
+        .intro-text {
+            font-size: 1.03rem;
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 12px;
+        }
+
+        /* Ornamental Name Plaque */
+        .name-frame {
+            position: relative;
+            display: inline-block;
+            min-width: 84%;
+            padding: 12px 24px;
+            margin: 6px auto 16px;
+            background: linear-gradient(180deg, #fffdf9 0%, #f7ede0 100%);
+            border: 1.5px solid var(--gold);
+            border-left: 5px double var(--maroon);
+            border-right: 5px double var(--maroon);
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(100, 35, 28, 0.08);
+        }
+
+        .name-frame h1 {
+            font-size: clamp(1.75rem, 6.2vw, 2.3rem);
+            font-weight: 700;
+            color: var(--maroon);
+            letter-spacing: 0.4px;
+        }
+
+        .demise-info {
+            font-size: 1.04rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .demise-date {
+            display: block;
+            font-size: clamp(1.45rem, 5.2vw, 1.8rem);
+            font-weight: 700;
+            color: var(--maroon);
+            margin: 2px 0;
+        }
+
+        .gods-will {
+            display: block;
+            font-size: 0.94rem;
+            color: var(--muted);
+            font-weight: 600;
+            font-style: italic;
+            margin-top: 4px;
+        }
+
+        /* Ornamental Divider */
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 18px auto;
+            width: 86%;
+            color: var(--gold);
+            font-size: 0.85rem;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+        }
+
+        .section-heading {
+            font-size: 1.24rem;
+            font-weight: 700;
+            color: var(--maroon);
+            margin-bottom: 10px;
+            letter-spacing: 0.3px;
+        }
+
+        /* Brahmbhoj Plaque */
+        .event-box {
+            background: linear-gradient(180deg, #fffdf9 0%, var(--box-bg) 100%);
+            border: 1.5px solid var(--gold);
+            border-radius: 8px;
+            padding: 18px 16px;
+            margin: 8px auto 14px;
+            box-shadow: inset 0 0 0 3px var(--card-top), inset 0 0 0 4px var(--gold-light);
+        }
+
+        .event-text {
+            font-size: 1.04rem;
+            font-weight: 600;
+            color: var(--ink);
+            margin-bottom: 10px;
+        }
+
+        .venue-link {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--maroon);
+            background: #fff;
+            border: 1.5px solid var(--gold);
+            border-radius: 6px;
+            padding: 10px 18px;
+            box-shadow: 0 2px 8px rgba(100, 35, 28, 0.06);
+            transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .venue-link:hover,
+        .venue-link:focus-visible {
+            background: #f5ebe0;
+            border-color: var(--maroon);
+            transform: translateY(-1px);
+        }
+
+        .venue-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .venue-cta {
+            display: inline-block;
+            margin-top: 3px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--muted);
+            text-decoration: underline;
+        }
+
+        .event-ending {
+            font-size: 1.02rem;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .request-note {
+            font-size: 0.98rem;
+            color: var(--muted);
+            font-weight: 600;
+            max-width: 92%;
+            margin: 0 auto 6px;
+        }
+
+        /* Family 2x2 Grid */
+        .family-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .family-card {
+            border: 1px solid var(--gold-light);
+            border-radius: 6px;
+            background: var(--box-bg);
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(69, 22, 17, 0.04);
+        }
+
+        .family-role {
+            background: linear-gradient(90deg, var(--maroon) 0%, var(--maroon-soft) 100%);
+            color: #fffaf2;
+            font-size: 0.9rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            letter-spacing: 0.3px;
+        }
+
+        .family-names {
+            padding: 10px 10px 12px;
+            font-size: 0.94rem;
+            font-weight: 600;
+            color: var(--ink);
+            line-height: 1.55;
+        }
+
+        .closing-line {
+            font-size: 0.97rem;
+            font-weight: 700;
+            color: var(--maroon-dark);
+            margin: 20px 0 14px;
+        }
+
+        .contact-bar {
+            display: inline-flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(90deg, var(--maroon-dark) 0%, var(--maroon) 50%, var(--maroon-dark) 100%);
+            color: #fffaf2;
+            padding: 9px 22px;
+            border-radius: 999px;
+            font-size: 0.98rem;
+            font-weight: 600;
+            border: 1px solid var(--gold);
+            box-shadow: 0 4px 12px rgba(69, 22, 17, 0.18);
+        }
+
+        .contact-bar a {
+            color: #fffaf2;
+            text-decoration: none;
+            border-bottom: 1px dashed rgba(255, 250, 242, 0.72);
+        }
+
+        .contact-bar a:hover {
+            opacity: 0.85;
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 30px 16px 26px;
+            }
+            .name-frame {
+                min-width: 96%;
+                padding: 10px 14px;
+            }
+            .family-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card-shell">
+        <main class="card">
+            <!-- Subtle Ornamental Corners -->
+            <svg class="corner tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M2 38V14C2 7.37 7.37 2 14 2H38" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M8 22C8 14.27 14.27 8 22 8" stroke="currentColor" stroke-width="1.1"/>
+                <circle cx="9" cy="9" r="2.2" fill="currentColor"/>
+            </svg>
+            <svg class="corner tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M2 38V14C2 7.37 7.37 2 14 2H38" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M8 22C8 14.27 14.27 8 22 8" stroke="currentColor" stroke-width="1.1"/>
+                <circle cx="9" cy="9" r="2.2" fill="currentColor"/>
+            </svg>
+            <svg class="corner bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M2 38V14C2 7.37 7.37 2 14 2H38" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M8 22C8 14.27 14.27 8 22 8" stroke="currentColor" stroke-width="1.1"/>
+                <circle cx="9" cy="9" r="2.2" fill="currentColor"/>
+            </svg>
+            <svg class="corner br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M2 38V14C2 7.37 7.37 2 14 2H38" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M8 22C8 14.27 14.27 8 22 8" stroke="currentColor" stroke-width="1.1"/>
+                <circle cx="9" cy="9" r="2.2" fill="currentColor"/>
+            </svg>
+
+            <header class="header-row">
+                <div class="diya-wrap" aria-hidden="true">
+                    <svg class="diya" viewBox="0 0 64 64" fill="none">
+                        <path class="flame" d="M32 7C32 7 40 18 40 26C40 31 36.5 34.5 32 34.5C27.5 34.5 24 31 24 26C24 18 32 7 32 7Z" fill="#e09234"/>
+                        <path class="flame" d="M32 15C32 15 36.5 21 36.5 26C36.5 28.8 34.5 31 32 31C29.5 31 27.5 28.8 27.5 26C27.5 21 32 15 32 15Z" fill="#fff0ad"/>
+                        <path d="M12 37C12 46.5 21 53 32 53C43 53 52 46.5 52 37H12Z" fill="#64231c"/>
+                        <ellipse cx="32" cy="37" rx="20" ry="4.5" fill="#8b3d33"/>
+                    </svg>
+                </div>
+
+                <div class="invocation">॥ ॐ शान्तिः ॥</div>
+
+                <div class="diya-wrap" aria-hidden="true">
+                    <svg class="diya" viewBox="0 0 64 64" fill="none">
+                        <path class="flame" d="M32 7C32 7 40 18 40 26C40 31 36.5 34.5 32 34.5C27.5 34.5 24 31 24 26C24 18 32 7 32 7Z" fill="#e09234"/>
+                        <path class="flame" d="M32 15C32 15 36.5 21 36.5 26C36.5 28.8 34.5 31 32 31C29.5 31 27.5 28.8 27.5 26C27.5 21 32 15 32 15Z" fill="#fff0ad"/>
+                        <path d="M12 37C12 46.5 21 53 32 53C43 53 52 46.5 52 37H12Z" fill="#64231c"/>
+                        <ellipse cx="32" cy="37" rx="20" ry="4.5" fill="#8b3d33"/>
+                    </svg>
+                </div>
+            </header>
+
+            <p class="intro-text">
+                अत्यंत दुःख के साथ सूचित करना पड़ रहा है कि<br>
+                हमारे पूज्य पिता जी
+            </p>
+
+            <div class="name-frame">
+                <h1>श्री मंगल सिंह सैनी</h1>
+            </div>
+
+            <p class="demise-info">
+                का स्वर्गवास दिनांक
+                <strong class="demise-date">14 दिसंबर 2026</strong>
+                को हो गया था।
+                <span class="gods-will">प्रभु की ऐसी ही इच्छा थी।</span>
+            </p>
+
+            <div class="divider" aria-hidden="true">❖</div>
+
+            <h2 class="section-heading">॥ जिनका ब्रह्मभोज ॥</h2>
+
+            <div class="event-box">
+                <p class="event-text">
+                    दिनांक <strong>24 दिसंबर 2026</strong>, दिन <strong>गुरुवार</strong> को<br>
+                    हमारे निज निवास स्थान
+                </p>
+
+                <a
+                    class="venue-link"
+                    href="https://maps.app.goo.gl/8768PD8UhW2jSFhA7?g_st=ac"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <div class="venue-title">बहादरपुर जट्ट, हरिद्वार (उत्तराखण्ड)</div>
+                    <span class="venue-cta">📍 Google Maps पर स्थान देखें</span>
+                </a>
+
+                <p class="event-ending">में होगा।</p>
+            </div>
+
+            <p class="request-note">
+                आपसे विनम्र निवेदन है कि इस दुःख की घड़ी में आकर शोकाकुल परिवार को सांत्वना दें।
+            </p>
+
+            <div class="divider" aria-hidden="true">❖</div>
+
+            <h2 class="section-heading">॥ शोकाकुल परिवार ॥</h2>
+
+            <div class="family-grid">
+                <div class="family-card">
+                    <div class="family-role">भाई</div>
+                    <div class="family-names">अतर सिंह सैनी</div>
+                </div>
+
+                <div class="family-card">
+                    <div class="family-role">पुत्र</div>
+                    <div class="family-names">प्रमोद सैनी, मनोज सैनी</div>
+                </div>
+
+                <div class="family-card">
+                    <div class="family-role">भतीजे</div>
+                    <div class="family-names">सुनील सैनी, पवन सैनी,<br>वीर सिंह सैनी, वंश सैनी</div>
+                </div>
+
+                <div class="family-card">
+                    <div class="family-role">पौत्र</div>
+                    <div class="family-names">अमन सैनी, देवाशीष सैनी, परीक्षित सैनी,<br>अभय सैनी, विनायक सैनी, देवांश सैनी</div>
+                </div>
+            </div>
+
+            <p class="closing-line">आपकी उपस्थिति ही हमारे लिए संबल एवं श्रद्धांजलि होगी।</p>
+
+            <div class="contact-bar">
+                <span>मोबाइल:</span>
+                <a href="tel:+919927451096">9927451096</a>
+                <span>,</span>
+                <a href="tel:+918171697246">8171697246</a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
